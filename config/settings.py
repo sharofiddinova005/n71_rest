@@ -118,3 +118,5 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
+# "svager avto sxema haqida malumot, get post qilish kerak "
+# "category, sapplier, product jadvallariga model yozib, git post ipea chiqarib kelish

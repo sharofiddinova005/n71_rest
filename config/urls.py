@@ -16,11 +16,16 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from configapp.views import *
+from configapp import views
 
 urlpatterns = [
-    path('admin/', admin.site.urls),
-    path('hello/', hello),
-    path('hello_post/', hello_post),
-    path('data/', data_get_post),
+    # path('admin/', admin.site.urls),
+    # path('hello/', hello),
+    # path('hello_post/', hello_post),
+    # path('data/', data_get_post),
+    # path('actor/', actor_api),
+    path('categories/', views.category),
+    path('suppliers/', views.supplier),
+    path('products/', views.product),
+
 ]
